@@ -14,12 +14,16 @@ Currently developing my technical skills in **Python, SQL and Excel**, while bui
 ## 📂 Featured Projects
 ### 📊 Financial Analysis App
 A financial analysis application developed with Python and Streamlit, featuring financial indicators, interactive dashboards, company comparisons, user authentication and data management.
+
 **Technologies:** Python, Streamlit, pandas, Plotly, SQLite
+
 🔗 [View Repository](https://github.com/lidiapcarvalho/financial-analysis-app)
 
 ### 📚 My Book Map
 A Python application to organize and analyze reading history, featuring interactive data visualization and geographical mapping.
+
 **Technologies:** Python, pandas, Plotly
+
 🔗 [View Repository](https://github.com/lidiapcarvalho/my-book-map)
 
 ## 📊 GitHub Statistics
